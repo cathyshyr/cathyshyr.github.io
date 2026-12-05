@@ -36,7 +36,7 @@ Assistant Professor in Biomedical Informatics, with secondary appointments in Pe
       </tr>
       <tr>
         <td><strong>Minh-Ha Nguyen, MPharm</strong></td>
-        <td>Clinical AI, epidemiology, large language models, and rare disease diagnosis</td>
+        <td>Causal inference, agentic AI, epidemiology, and rare disease diagnosis</td>
         <td>PhD Candidate</td>
         <td><img src="{{ '/assets/img/Nguyen.png' | relative_url }}" alt="Minh-Ha Nguyen" width="110" /></td>
       </tr>
