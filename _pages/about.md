@@ -32,11 +32,13 @@ latest_posts:
 
 The Shyr Lab develops, evaluates, and implements novel statistical machine learning and artificial intelligence methods to advance precision medicine. Our work brings together biostatistics and biomedical informatics to address clinically important problems using rigorous and reproducible methods.
 
+Our rare disease research is closely connected with the [Potocsnak Center for Undiagnosed and Rare Disorders](https://www.vumc.org/potocsnak-center/) at Vanderbilt University Medical Center and the NIH-sponsored [Undiagnosed Diseases Network](https://undiagnosed.hms.harvard.edu/), where we develop and validate computational approaches to support clinical decision-making for patients with undiagnosed and rare disorders.
+
 Our main research areas include:
 
-1. **Trustworthy clinical AI for rare and undiagnosed diseases:** developing large language model and machine learning methods for clinical phenotyping, diagnostic reasoning, and earlier diagnosis, including applications within the Undiagnosed Diseases Network.
-2. **Causal machine learning for precision medicine:** developing methods for multi-study data integration, heterogeneous treatment effect estimation, and personalized treatment decisions.
-3. **Generalizable biomedical machine learning:** creating methods that remain reliable across heterogeneous datasets, patient populations, and clinical settings.
+1. **AI and agentic systems for rare and undiagnosed diseases:** developing large language models, AI agents, and clinical decision-support tools to improve and accelerate diagnosis of rare and undiagnosed diseases
+2. **Causal inference for precision medicine:** developing causal machine learning methods to understand disease mechanisms, estimate heterogeneous treatment effects, integrate evidence across studies, and support personalized clinical decision-making.
+3. **Generalizable and multi-study biomedical machine learning:** developing statistical learning methods that leverage heterogeneous, multi-study data (e.g., EHR, biobank data) to improve generalizability across datasets, patient populations, and clinical settings.
 
 ## About the PI
 
